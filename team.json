@@ -1,0 +1,15 @@
+{
+  "group": {
+    "name": "Group 8",
+    "tagline": "POWER PUFFBOYS",
+    "subject": "PT 101 · Platform Technologies · ",
+    "school": "Topic 2: Page Replacement"
+  },
+  "members": [
+    {"name": "BELLO, JETLI B", "role": "Project Leader",      "task": "Plans, assigns tasks, Main coder", "github": "unknown-brick", "photo": "assets/members/jet.png"},
+    {"name": "DE RAMON, CARL ADRIAN A.", "role": "Algorithm Developer", "task": "Front End, Paper", "github": "Crypti-Fox-11", "photo": "assets/members/ian.png"},
+    {"name": "ALDAY, ERICK MATTHEW A.", "role": "UI / UX Developer",   "task": "Front End, Paper", "github": "kazehxya", "photo": "assets/members/matt.png"},
+    {"name": "CHAVEZ,RENZKYLE", "role": "Tester / QA",         "task": "Back End, Paper", "github": "RKDC107", "photo": "assets/members/rk.png"},
+    {"name": "MANALO, JOHN LAURENCE ", "role": "Documentation Lead",  "task": "Back End, Paper", "github": "jlwrnz", "photo": "assets/members/lrnc.png"}
+  ]
+}
